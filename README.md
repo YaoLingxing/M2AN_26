@@ -1,6 +1,6 @@
 # A Cartesian Grid Method for Advection-Diffusion Equations with Robin Boundary Conditions on Moving Domains
 
-This repository contains the source code for two numerical experiments from the paper.
+This repository contains the source code for four numerical experiments from the paper.
 
 ## One-dimensional simulation
 
@@ -10,6 +10,14 @@ This repository contains the source code for two numerical experiments from the 
 python3 -m pip install numpy scipy pandas
 python3 Code1D/main.py
 ```
+
+## Moving circular interface
+
+[fixCircleIn](fixCircleIn/) solves the manufactured-solution problem inside a moving circular interface. The scripts reproduce the space–time convergence plots, GMRES iteration history, solution snapshots, and membrane overlay. See the [circular interior instructions](fixCircleIn/README.md) for the build and plotting commands.
+
+## Moving star-shaped interface
+
+[fixStarOut](fixStarOut/) solves the manufactured-solution problem outside a moving star-shaped interface. The scripts reproduce the convergence plots, GMRES iteration history, and exterior solution snapshots in `diag_plots/`. See the [star-shaped exterior instructions](fixStarOut/README.md) for the build and plotting commands.
 
 ## Coupled chemical simulations
 
